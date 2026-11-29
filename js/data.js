@@ -285,7 +285,7 @@ const SERVICES = [
     image: 'images/dress-182.jpg',
     description: 'Visual identity work for studios, hospitality, and independent brands who want a point of view rather than stock.',
     includes: ['Creative direction & shot list', 'Half or full-day studio or location shoot', 'Usage licensing for web & print', 'Curated final asset library'],
-    price: 'Custom quote',
+    price: '$450 per hour',
   },
   {
     title: 'Family Photography',
