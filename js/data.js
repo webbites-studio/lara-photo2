@@ -319,4 +319,12 @@ const SERVICES = [
     includes: ['Pre-session consultation', 'Guided but unposed direction', 'A curated gallery of fully edited images'],
     price: '$350 per hour',
   },
+  {
+    title: 'Dress Rental for Photoshoots',
+    slug: 'dress-rental',
+    image: 'images/dress-86.jpg',
+    description: 'Make your photoshoot unforgettable with our exclusive collection of beautiful dresses. Elegant dresses for rent, perfect for individual, maternity, couple, and creative photoshoots — each selected to add a special touch of elegance, femininity, and romance to your images.',
+    includes: ['Sizes S–XL with adjustable corset designs', 'Fits a range of body shapes', 'Each additional dress – $50'],
+    price: '$100 for 1 dress',
+  },
 ];
