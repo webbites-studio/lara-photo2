@@ -309,6 +309,7 @@ const SERVICES = [
     image: 'images/studio-15.jpg',
     description: 'Studio portraits with a relaxed, personal feel.',
     includes: ['Pre-session consultation', 'Guided portrait session', 'A curated gallery of fully edited images'],
+    price: '$350 + studio rental',
   },
   {
     title: 'Senior Photography',
