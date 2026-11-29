@@ -97,7 +97,7 @@ function updateHeaderTheme(x) {
 
 function updateActiveNav(x) {
   if (isMobile()) return;
-  const ids = ['portfolio', 'about', 'services', 'contact'];
+  const ids = ['portfolio', 'about', 'services', 'testimonials', 'contact'];
   let current = '';
   ids.forEach((id) => {
     const el = document.getElementById(id);
