@@ -233,24 +233,24 @@ const PROJECTS = [
 
 const TESTIMONIALS = [
   {
-    quote: 'Lara has a rare gift for making you forget the camera is there. The images from our wedding feel less like photographs and more like memories that were always ours.',
-    name: 'Isabelle & Marco',
-    role: 'Berkshires Wedding',
+    quote: 'I just finished going through the photos, and I absolutely love them! You captured our day so beautifully, and every picture feels so natural and full of emotion. Looking at them brought back all the happiness, excitement, and love we felt throughout the celebrations. Thank you so much for all the time, effort, and care you put into capturing every little detail. These are memories we’ll cherish for a lifetime, and we’re so grateful that you were the one to preserve them so perfectly.',
+    name: 'Happy Clients',
+    role: 'Wedding Celebration',
   },
   {
-    quote: 'She photographed our family the way I hope we will remember these years — unhurried, tender, and completely ourselves.',
-    name: 'The Ellison Family',
-    role: 'Concord Session',
+    quote: 'We absolutely loved our family photoshoot with Lara! She made us feel comfortable and captured so many beautiful moments. The photos are full of love and warmth. Thank you for these wonderful memories!',
+    name: 'Happy Clients',
+    role: 'Family Session',
   },
   {
-    quote: 'Working with Lara on our campaign was effortless. She arrived with a clear point of view and delivered images with more restraint and elegance than we imagined.',
-    name: 'Noor Al-Sayed',
-    role: 'Creative Director, Maison Adele',
+    quote: 'An amazing experience! Lara knows how to find the perfect angles and make you feel beautiful in front of the camera. I absolutely love my photos!',
+    name: 'Happy Client',
+    role: 'Portrait Session',
   },
   {
-    quote: 'Every portrait she has taken of me feels like the truest version of who I was at that moment. That is a rare kind of talent.',
-    name: 'Claire Whitfield',
-    role: 'Portrait Client',
+    quote: 'I felt like a princess! The beautiful dress, atmosphere, and Lara’s creativity made this photoshoot magical. I will definitely come back for another session!',
+    name: 'Happy Client',
+    role: 'Dress Session',
   },
 ];
 
