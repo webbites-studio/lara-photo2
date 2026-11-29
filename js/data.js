@@ -252,6 +252,16 @@ const TESTIMONIALS = [
     name: 'Happy Client',
     role: 'Dress Session',
   },
+  {
+    quote: 'We had a wonderful experience with Lara! She was patient with the kids and made the whole family feel comfortable. The photos turned out beautiful, capturing genuine smiles and special moments. We absolutely love them!',
+    name: 'Happy Clients',
+    role: 'Family Session',
+  },
+  {
+    quote: 'Lara captured our wedding day so beautifully! Every photo brings back the emotions of that special day. We are so happy we chose her to tell our love story!',
+    name: 'Happy Clients',
+    role: 'Wedding',
+  },
 ];
 
 const SERVICES = [
