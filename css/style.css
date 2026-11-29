@@ -1339,6 +1339,24 @@ p {
     bottom: 1rem;
   }
 
+  .menu-toggle[aria-expanded="true"] span:nth-child(1),
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    top: calc(50% - 1px);
+    bottom: auto;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: rotate(-45deg);
+  }
+
   .mobile-menu a:not(.mobile-social a) {
     display: block;
     padding: 0.35rem 0;
