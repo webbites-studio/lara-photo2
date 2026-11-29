@@ -845,7 +845,7 @@ p {
 }
 
 .service-col p {
-  color: var(--ink);
+  color: #4a433c;
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.65;
@@ -858,7 +858,7 @@ p {
   padding: 0;
   font-size: 0.9rem;
   font-weight: 400;
-  color: var(--ink);
+  color: #4a433c;
 }
 
 .sv-includes li {
