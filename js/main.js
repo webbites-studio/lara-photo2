@@ -228,8 +228,7 @@ function renderPortfolio() {
     fig.className = `panel film-item size-${item.size || 'tall'}`;
     fig.setAttribute('data-theme', item.size === 'full' ? 'dark' : 'light');
     fig.innerHTML = `
-      <img src="${item.img}" alt="${item.title} — photograph" loading="lazy">
-      <figcaption>${item.title} · ${item.category}</figcaption>`;
+      <img src="${item.img}" alt="${item.title} — photograph" loading="lazy">`;
     fig.addEventListener('click', () => openLightbox(i));
     wrap.appendChild(fig);
   });
@@ -262,7 +261,7 @@ function paintLightbox() {
   const cap = lightbox.querySelector('.lightbox-cap');
   image.src = item.img;
   image.alt = item.title;
-  cap.textContent = `${item.title} · ${item.category}`;
+  cap.textContent = '';
 }
 
 function lbStep(dir) {
@@ -278,6 +277,14 @@ if (lightbox) {
   lightbox.addEventListener('click', (e) => {
     if (e.target === lightbox) closeLightbox();
   });
+  let touchX = null;
+  lightbox.addEventListener('touchstart', (e) => { touchX = e.changedTouches[0].clientX; }, { passive: true });
+  lightbox.addEventListener('touchend', (e) => {
+    if (touchX === null) return;
+    const dx = e.changedTouches[0].clientX - touchX;
+    touchX = null;
+    if (Math.abs(dx) > 50) lbStep(dx < 0 ? 1 : -1);
+  }, { passive: true });
 }
 
 document.addEventListener('keydown', (e) => {
@@ -371,9 +378,31 @@ if (form) {
       if (!valid) ok = false;
     });
     if (!ok) return;
-    form.classList.add('is-hidden');
-    const success = document.getElementById('form-success');
-    if (success) success.classList.add('is-visible');
+    const btn = form.querySelector('button[type="submit"]');
+    if (btn) btn.disabled = true;
+    const data = Object.fromEntries(new FormData(form));
+    data._subject = `New inquiry from ${data.name}`;
+    data._replyto = data.email;
+    data._captcha = 'false';
+    fetch('https://formsubmit.co/ajax/larusyanic@gmail.com', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify(data),
+    })
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+      })
+      .then((json) => {
+        if (json.success === false || json.success === 'false') throw new Error(json.message || 'Send failed');
+        form.classList.add('is-hidden');
+        const success = document.getElementById('form-success');
+        if (success) success.classList.add('is-visible');
+      })
+      .catch(() => {
+        if (btn) btn.disabled = false;
+        alert('Sorry, your message could not be sent. Please email larusyanic@gmail.com directly.');
+      });
   });
 }
 

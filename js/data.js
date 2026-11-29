@@ -124,7 +124,18 @@ const PORTFOLIO = [
   { category: 'events', title: 'Celebration', size: 'wide', img: 'images/wingllc-234.jpg' },
   { category: 'events', title: 'A Moment Together', size: 'wide', img: 'images/wingllc-238.jpg' },
   { category: 'weddings', title: 'Ever After', size: 'wide', img: 'images/wedding-2.jpg' },
-  { category: 'weddings', title: 'Two Rings', size: 'tall', img: 'images/wedding-88.jpg' },
+  ...[
+    [12, 'portrait'], [14, 'portrait'], [20, 'portrait'], [30, 'portrait'], [41, 'portrait'],
+    [46, 'portrait'], [47, 'wide'], [57, 'wide'], [67, 'portrait'], [88, 'wide'],
+    [94, 'portrait'], [141, 'wide'], [308, 'portrait'], [331, 'wide'], [344, 'portrait'],
+    [345, 'portrait'], [351, 'wide'], [359, 'wide'], [363, 'wide'], [366, 'wide'],
+    [403, 'portrait'], [406, 'portrait'], [1222, 'wide'], [3000, 'wide'],
+  ].map(([n, size], i) => ({
+    category: 'weddings',
+    title: `Wedding ${i + 1}`,
+    size,
+    img: `images/wedding-${n}.jpg`,
+  })),
 ];
 
 const PROJECTS = [
@@ -250,15 +261,15 @@ const SERVICES = [
     image: 'images/portrait-110.jpg',
     description: 'Individual, family, couple, and maternity sessions made to feel like a conversation — never a performance.',
     includes: ['Pre-session consultation', '1–2 hours on location', 'Guided but unposed direction', 'A curated gallery of fully edited images'],
-    price: 'From $650',
+    price: '$350 per hour',
   },
   {
     title: 'Wedding Photography',
     slug: 'wedding',
     image: 'images/wedding-2.jpg',
     description: 'Documentary-led wedding coverage with an editorial eye — present for the quiet hours as much as the vows.',
-    includes: ['Full planning conversation', '8–10 hours of coverage', 'Second photographer on request', 'Online gallery & print rights for personal use'],
-    price: 'From $4,200',
+    includes: ['Full planning conversation', '2–6 hours of coverage', 'Second photographer on request', 'Online gallery & print rights for personal use'],
+    price: '$800 for 2–6 hours',
   },
   {
     title: 'Event Photography',
@@ -266,7 +277,7 @@ const SERVICES = [
     image: 'images/wingllc-16.jpg',
     description: 'Discreet, cinematic coverage of dinners, gatherings, and celebrations — the atmosphere, not just the guest list.',
     includes: ['Advance walkthrough', 'Half or full-day coverage', 'Candid & detail-led approach', 'Edited gallery within two weeks'],
-    price: 'From $1,400',
+    price: '$1,200',
   },
   {
     title: 'Brand & Commercial Photography',
@@ -282,7 +293,7 @@ const SERVICES = [
     image: 'images/family_2034-portfolio.jpg',
     description: 'Family sessions made to feel like a conversation — capturing genuine moments together.',
     includes: ['Pre-session consultation', '1–2 hours on location', 'Guided but unposed direction', 'A curated gallery of fully edited images'],
-    price: 'From $650',
+    price: '$350 per hour (up to 5 people)',
   },
   {
     title: 'Engagement Photography',
@@ -290,6 +301,7 @@ const SERVICES = [
     image: 'images/engagement-38.jpg',
     description: 'Engagement photographs capturing the joy and connection between you.',
     includes: ['Pre-session consultation', 'Guided but unposed direction', 'A curated gallery of fully edited images'],
+    price: '$350 per hour',
   },
   {
     title: 'Studio Photography',
@@ -304,5 +316,6 @@ const SERVICES = [
     image: 'images/senior-39.jpg',
     description: 'Senior portraits celebrating your personality and this milestone.',
     includes: ['Pre-session consultation', 'Guided but unposed direction', 'A curated gallery of fully edited images'],
+    price: '$350 per hour',
   },
 ];
