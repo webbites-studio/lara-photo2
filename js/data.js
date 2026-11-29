@@ -262,6 +262,11 @@ const TESTIMONIALS = [
     name: 'Happy Clients',
     role: 'Wedding',
   },
+  {
+    quote: 'I hired Lara for a women’s networking event and I absolutely loved the pictures! They are so lively and of amazing quality, showing all the special moments of the event.',
+    name: 'Happy Client',
+    role: 'Women’s Networking Event',
+  },
 ];
 
 const SERVICES = [
