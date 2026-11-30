@@ -438,6 +438,14 @@ p {
   line-height: 0.88;
 }
 
+.hero-copy h1 .h1-sub {
+  display: block;
+  margin-top: 0.9rem;
+  font-size: clamp(1.1rem, 2.6vw, 2.4rem);
+  letter-spacing: 0.5em;
+  line-height: 1.2;
+}
+
 .hero-copy .cta-row {
   margin-top: 1.8rem;
   display: flex;
